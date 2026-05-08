@@ -21,6 +21,8 @@ This repository demonstrates the successful setup of an AI-integrated developmen
 - **Extension Identification**: 
   - *Issue*: Multiple extensions with similar names appeared in the search.
   - *Solution*: Verified the official developers (e.g., Anthropic for Claude Code) to ensure the correct tools were installed.
+  -Issue: Commit failed because "user.name" and "user.email" were not configured in the new IDE.
+  -Solution: Configured global Git settings via the terminal.
 
 ## Summary
 The environment is now fully configured and ready for AI-assisted development and research tasks.
